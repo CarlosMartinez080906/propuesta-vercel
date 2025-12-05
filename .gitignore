@@ -1,0 +1,5 @@
+# Archivos y carpetas que no deberían subirse a GitHub
+node_modules/
+.env
+.DS_Store
+Thumbs.db
